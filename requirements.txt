@@ -1,0 +1,9 @@
+smolagents[openai]>=1.20
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+gradio>=6.0
+python-dotenv>=1.0
+# notebook y pruebas
+jupyter
+pytest

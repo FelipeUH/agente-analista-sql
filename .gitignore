@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+outputs/*.png
+.venv/
+venv/
+.gradio/
+
+# guion personal del video (no se publica)
+docs/guion_video.md
