@@ -8,7 +8,7 @@ que responde preguntas de negocio **en español** sobre una base de datos relaci
 junto con la SQL usada para poder verificarla.
 
 - 📓 Informe técnico: [`notebooks/informe_tecnico.ipynb`](notebooks/informe_tecnico.ipynb)
-- 🎥 Video de sustentación: _<enlace>_
+- 🎥 Video de sustentación: https://youtu.be/UiaiqdXtXBE
 - 🎓 Certificado de la Unidad 1 del Hugging Face Agents Course: [`docs/certificado-unidad1.webp`](docs/certificado-unidad1.webp)
 - 👤 Estudiante: Felipe Uribe Holguin
 
